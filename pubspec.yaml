@@ -40,7 +40,7 @@ flutter:
     # https://flutter.dev/to/pubspec-plugin-platforms
     # -------------------
       android:
-        package: com.example.storage_info
+        package: com.example.storage_info_plugin
         pluginClass: StorageInfoPlugin
     # -------------------
 
