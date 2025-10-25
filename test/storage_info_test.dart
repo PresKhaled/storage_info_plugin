@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:storage_info/storage_info.dart';
-import 'package:storage_info/storage_info_platform_interface.dart';
-import 'package:storage_info/storage_info_method_channel.dart';
+import 'package:storage_info_plugin/storage_info.dart';
+import 'package:storage_info_plugin/storage_info_platform_interface.dart';
+import 'package:storage_info_plugin/storage_info_method_channel.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 
 class MockStorageInfoPlatform

@@ -10,7 +10,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 
-import 'package:storage_info/storage_info.dart';
+import 'package:storage_info_plugin/storage_info.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();

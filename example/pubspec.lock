@@ -207,7 +207,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.12.1"
-  storage_info:
+  storage_info_plugin:
     dependency: "direct main"
     description:
       path: ".."
