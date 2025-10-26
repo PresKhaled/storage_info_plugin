@@ -1,0 +1,55 @@
+# Xcode
+.build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+project.xcworkspace
+xcuserdata
+DerivedData
+.DS_Store
+
+# Swift Package Manager (SPM)
+.swiftpm/
+
+# CocoaPods
+PODS_ROOT/
+Pods/
+
+# Flutter
+.flutter-plugins
+.packages
+.dart_tool/
+.symlinks/
+Flutter/App.framework
+Flutter/Flutter.framework
+Flutter/Flutter.podspec
+Flutter/Generated.xcconfig
+Flutter/ephemeral/
+Flutter/app.flx
+Flutter/app.zip
+Flutter/flutter_assets/
+Flutter/flutter_export_environment.sh
+Runner/GeneratedPluginRegistrant.*
+ServiceDefinitions.json
+
+# Miscellaneous
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.app
+*.xcarchive
+*.xccheckout
+*.swp
+*.bak
+*~.nib
+*~.xib
+.sconsign.dblite
+.tags*
+**/.vagrant/
+**/*sync/

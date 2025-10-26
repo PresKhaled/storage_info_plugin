@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+# Libraries should not include pubspec.lock, per https://dart.dev/guides/libraries/private-files#pubspeclock.
+/pubspec.lock
+**/doc/api/
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
+.flutter-plugins
+.packages
+local.properties
+
+# Compiled output
+*.cxx
+*.o
+*.lo
+*.la
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.jar
+*.keystore
+
+# Android specific
+/android/gradle/
+/android/.gradle/
+/android/build/
+/android/local.properties
+/android/key.properties
+/android/*.iml
+/android/gradlew
+/android/gradlew.bat
+
+# iOS specific
+/ios/.symlinks
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/ephemeral
+/ios/.bundle_tool_stdout
+/ios/Pods
+/ios/.generated
+/ios/.xcode_cache
+/ios/*.xcodeproj/xcuserdata/
+/ios/*.xcworkspace/xcuserdata/
+/ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+/ios/*.xcworkspace/xcshareddata/
