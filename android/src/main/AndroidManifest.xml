@@ -1,6 +1,0 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-  package="com.example.storage_info_plugin">
-    <!-- Permissions -->
-    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" /><!-- Android 11+, version 30+ -->
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-</manifest>
